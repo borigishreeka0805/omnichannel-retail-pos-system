@@ -1,3 +1,3 @@
-# omnichannel-retail-pos-system-project
 
-[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-wmfxrnqf)
+# omnichannel-retail-pos-system
+>>>>>>> cc4f1c0a71630dfb22b55ca996c7d4b8f75c5777
