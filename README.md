@@ -75,31 +75,69 @@ src/
 ├── styles/
 ├── services/
 └── utils/
+```
 
-⚙️ Installation
-1️⃣ Clone the repository
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone the repository
+
+```bash
 git clone https://github.com/borigishreeka0805/omnichannel-retail-pos-system.git
-2️⃣ Navigate to project folder
+```
+
+### 2️⃣ Navigate to project folder
+
+```bash
 cd omnichannel-retail-pos-system
-3️⃣ Install dependencies
+```
+
+### 3️⃣ Install dependencies
+
+```bash
 npm install
-4️⃣ Start the development server
+```
+
+### 4️⃣ Start the development server
+
+```bash
 npm run dev
-🌐 Future Enhancements
-AI-powered analytics
-Real-time notifications
-Cloud database integration
-Mobile app support
-Advanced reporting system
-Online payment gateway integration
-📸 Screenshots
+```
+
+---
+
+## 🌐 Future Enhancements
+
+- AI-powered analytics
+- Real-time notifications
+- Cloud database integration
+- Mobile app support
+- Advanced reporting system
+- Online payment gateway integration
+
+---
+
+## 📸 Screenshots
 
 Add your project screenshots here.
 
-🤝 Contributing
+---
+
+## 🤝 Contributing
 
 Contributions are welcome. Feel free to fork the repository and submit pull requests.
 
-📄 License
+---
+
+## 📄 License
 
 This project is developed for educational and learning purposes.
+
+---
+
+## 👨‍💻 Author
+
+Developed by Shreeka
+
+GitHub: https://github.com/borigishreeka0805
