@@ -76,7 +76,7 @@ src/
 ├── services/
 └── utils/
 
-#⚙️ Installation
+⚙️ Installation
 1️⃣ Clone the repository
 git clone https://github.com/borigishreeka0805/omnichannel-retail-pos-system.git
 2️⃣ Navigate to project folder
